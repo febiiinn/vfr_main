@@ -1,0 +1,15 @@
+com\capstone\com\vfr_backend\dto\JwtAuthResponse.class
+com\capstone\com\vfr_backend\controller\AuthController.class
+com\capstone\com\vfr_backend\dto\AuthResponse.class
+com\capstone\com\vfr_backend\VfrBackendApplication.class
+com\capstone\com\vfr_backend\service\MessageCentralService.class
+com\capstone\com\vfr_backend\service\CustomUserDetailsService.class
+com\capstone\com\vfr_backend\model\User.class
+com\capstone\com\vfr_backend\exception\GlobalExceptionHandler.class
+com\capstone\com\vfr_backend\config\JwtUtil.class
+com\capstone\com\vfr_backend\repository\UserRepository.class
+com\capstone\com\vfr_backend\dto\OtpVerificationRequest.class
+com\capstone\com\vfr_backend\service\AuthService.class
+com\capstone\com\vfr_backend\config\SecurityConfig.class
+com\capstone\com\vfr_backend\config\JwtAuthenticationFilter.class
+com\capstone\com\vfr_backend\dto\AuthRequest.class
